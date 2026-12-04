@@ -107,14 +107,6 @@ export function Home() {
                 </div>
               </a>
             ))}
-            <div className="pf-soon rise">
-              <Sun className="pf-soon-sun" />
-              <div>
-                <p className="pf-where">{t.projects.soon.where}</p>
-                <h3>{t.projects.soon.name}</h3>
-                <p className="pf-line">{t.projects.soon.line}</p>
-              </div>
-            </div>
           </div>
         </section>
 
