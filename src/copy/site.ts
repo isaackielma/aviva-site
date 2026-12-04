@@ -26,8 +26,8 @@ export const site = {
         ctaInvest: "Acesso para investidores",
       },
       statement: {
-        text: "O lucro é a consequência. O valor é o propósito.",
-        body: "A maioria dos incorporadores mede o sucesso pelo que leva de um lugar. A Aviva mede pelo que deixa: novas formas de viver em comunidade, um urbanismo mais natural e mais bonito, energia renovável e uma economia local mais forte em cada lugar onde chegamos.",
+        text: "Há quem construa sobre um lugar. Nós construímos com ele.",
+        body: "A terra, o mar, a comunidade e o tempo entram no projeto antes do primeiro traço. O resultado são lugares mais bonitos, mais vivos e mais valiosos, porque não tiram nada de onde estão. Esse é o nosso retorno: o da propriedade e o do lugar, em simbiose com quem faz dele o seu lar.",
       },
       numbers: [
         { v: "3", k: "Projetos em Portugal" },
@@ -110,8 +110,8 @@ export const site = {
         ctaInvest: "Investor access",
       },
       statement: {
-        text: "Profit is the consequence. Value is the purpose.",
-        body: "Most developers measure success by what they take from a place. Aviva measures it by what we leave: new ways of living together, more natural and beautiful urban design, renewable energy and a stronger local economy wherever we arrive.",
+        text: "Some build on a place. We build with it.",
+        body: "The land, the sea, the community and time come into the project before the first line is drawn. The result is places that are more beautiful, more alive and more valuable, because they take nothing from where they stand. That is our return: the property's and the place's, in symbiosis with those who make it their home.",
       },
       numbers: [
         { v: "3", k: "Projects in Portugal" },
