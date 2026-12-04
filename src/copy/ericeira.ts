@@ -13,7 +13,7 @@ export const ericeira: L<Project> = {
     slug: "ericeira",
     name: "Ericeira Coastal Campus",
     where: "Ericeira, Mafra",
-    card: { img: "eri-sunset", line: "Um campus universitário, um hotel de padrão seis estrelas e 25 residências na Reserva Mundial de Surf.", status: "≈ 50 ha · investimento ≈ €165 M" },
+    card: { img: "r-eri-campus2", line: "Um campus universitário, um hotel de padrão seis estrelas e 25 residências na Reserva Mundial de Surf.", status: "≈ 50 ha · investimento ≈ €165 M" },
     seo: { title: "Ericeira Coastal Campus | Aviva", description: "Campus universitário, hotel de padrão seis estrelas operado por estudantes e 25 residências no topo da falésia, em Ericeira." },
     hero: {
       img: "eri-sunset",
@@ -180,7 +180,7 @@ export const ericeira: L<Project> = {
     slug: "ericeira",
     name: "Ericeira Coastal Campus",
     where: "Ericeira, Mafra",
-    card: { img: "eri-sunset", line: "A university campus, a six-star-standard hotel and 25 homes in a World Surfing Reserve.", status: "≈ 50 ha · investment ≈ €165M" },
+    card: { img: "r-eri-campus2", line: "A university campus, a six-star-standard hotel and 25 homes in a World Surfing Reserve.", status: "≈ 50 ha · investment ≈ €165M" },
     seo: { title: "Ericeira Coastal Campus | Aviva", description: "A university campus, a six-star hotel run by students and 25 cliff-top homes in Ericeira." },
     hero: {
       img: "eri-sunset",
