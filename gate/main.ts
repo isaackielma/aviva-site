@@ -89,7 +89,8 @@ apply();
 // The film: lighter file on phones; the still frame stays for reduced motion or refused autoplay.
 const film = $<HTMLVideoElement>(".g-film");
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  film.src = window.matchMedia("(max-width: 800px)").matches ? "media/aviva-720.mp4" : "media/aviva-1080.mp4";
+  const vw = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
+  film.src = vw <= 900 ? "media/aviva-720.mp4" : vw <= 2000 ? "media/aviva-1080.mp4" : "media/aviva-1440.mp4";
   film.play().catch(() => {});
 }
 requestAnimationFrame(() => document.body.classList.add("ready"));

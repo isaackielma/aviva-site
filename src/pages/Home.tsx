@@ -14,7 +14,8 @@ function HeroFilm() {
     const el = v.current;
     if (!el) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    el.src = window.matchMedia("(max-width: 800px)").matches ? "media/aviva-720.mp4" : "media/aviva-1080.mp4";
+    const w = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
+    el.src = w <= 900 ? "media/aviva-720.mp4" : w <= 2000 ? "media/aviva-1080.mp4" : "media/aviva-1440.mp4";
     el.play().catch(() => {
       /* autoplay refused: the still frame stays */
     });
