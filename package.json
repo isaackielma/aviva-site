@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && vite build -c vite.gate.config.ts && cp -r public/media public/favicon.svg dist-gate/",
+    "build": "tsc -b && vite build && vite build -c vite.gate.config.ts && cp -r public/media public/favicon.svg public/og-aviva.jpg public/apple-touch-icon.png dist-gate/",
     "build:preview": "tsc -b && VITE_PREVIEW=1 vite build -c vite.gate.config.ts && VITE_PREVIEW=1 vite build && mv dist/index.html dist/inicio.html && cp dist-gate/index.html dist/index.html && cp -r dist-gate/assets/. dist/assets/",
     "start": "bun server.ts"
   },
