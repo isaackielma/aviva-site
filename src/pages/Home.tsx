@@ -6,6 +6,7 @@ import { Sun } from "../Logo";
 import { useMotion } from "../motion";
 import { Footer, Header, Pic, href, img, useLang, type PageId } from "../ui";
 import { Numbers } from "../sections";
+import { PortugalMap } from "../PortugalMap";
 
 /** The opening film: the lighter file on phones, the sharper one on larger screens; still frame first. */
 function HeroFilm() {
@@ -109,6 +110,8 @@ export function Home() {
             ))}
           </div>
         </section>
+
+        <PortugalMap lang={lang} names={Object.fromEntries(projects.map((p) => [p.slug, p.name]))} />
 
         <section className="invest" id="investir">
           <div className="invest-media">

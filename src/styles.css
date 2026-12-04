@@ -343,6 +343,40 @@ em { font-style: italic; }
 .exp figcaption span { color: var(--ink-2); font-size: 15.5px; }
 .exp-note { margin-top: clamp(32px, 5vh, 48px); font-size: 13px; color: var(--stone); }
 
+
+/* ---------- the map ---------- */
+.pmap { padding: 0 0 var(--sec); background: var(--paper); }
+.pm-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(20px, 3vw, 40px); align-items: stretch; }
+.pm-card { background: var(--bone); border: 1px solid var(--line); padding: clamp(16px, 2.4vw, 32px); display: flex; flex-direction: column; }
+.pm-card svg { width: 100%; height: auto; display: block; overflow: visible; }
+.pm-main svg { max-height: 640px; overflow: hidden; }
+.pm-card figcaption { margin-top: 14px; font-size: 11px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--stone); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; }
+.pm-card figcaption span { letter-spacing: 0.08em; text-transform: none; font-size: 13px; }
+.pm-side { display: flex; flex-direction: column; gap: clamp(20px, 3vw, 40px); }
+.pm-es { fill: var(--linen); opacity: 0.55; stroke: none; }
+.pm-land { fill: rgba(199, 118, 40, 0); stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.4s cubic-bezier(0.5, 0, 0.2, 1), fill 1.4s ease 1.6s; vector-effect: non-scaling-stroke; }
+.pmap.on .pm-land { stroke-dashoffset: 0; fill: rgba(199, 118, 40, 0.07); }
+.pm-city { opacity: 0; transition: opacity 0.8s ease 1.2s; }
+.pmap.on .pm-city { opacity: 1; }
+.pm-city circle { fill: var(--stone); }
+.pm-city text { font-family: var(--sans); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; fill: var(--stone); }
+.pm-pin { opacity: 0; transition: opacity 0.7s ease; cursor: pointer; }
+.pmap.on .pm-pin { opacity: 1; }
+.pm-dot { fill: var(--sun); stroke: var(--paper); stroke-width: 2; transition: r 0.3s; }
+.pm-pulse { fill: none; stroke: var(--sun); stroke-width: 1.2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.pmap.on .pm-pulse { animation: pm-pulse 2.8s ease-out 2.2s infinite; }
+@keyframes pm-pulse { 0% { transform: scale(0.4); opacity: 0.9; } 100% { transform: scale(2.2); opacity: 0; } }
+.pm-name { font-family: var(--serif); font-size: 21px; fill: var(--ink); }
+.pm-place { font-family: var(--sans); font-size: 11.5px; letter-spacing: 0.06em; fill: var(--ink-2); }
+.pm-pin.hot .pm-dot, .pm-pin:hover .pm-dot, .pm-pin:focus-visible .pm-dot { r: 8; }
+.pm-pin.hot .pm-name, .pm-pin:hover .pm-name { fill: var(--sun); }
+.pm-list { list-style: none; border-top: 1px solid var(--line); }
+.pm-list a { display: grid; grid-template-columns: 40px 1fr auto; align-items: baseline; gap: 12px; padding: 18px 0; border-bottom: 1px solid var(--line); transition: color 0.3s, padding 0.3s; }
+.pm-list a:hover, .pm-list a.hot { color: var(--sun); padding-left: 8px; }
+.pm-n { font-size: 12px; letter-spacing: 0.2em; color: var(--stone); }
+.pm-l { font-family: var(--serif); font-size: clamp(22px, 2vw, 28px); line-height: 1.2; }
+.pm-o { font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--stone); }
+
 /* ---------- about ---------- */
 .about { padding: var(--sec) 0; background: var(--paper); }
 .team { display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(14px, 2vw, 32px); }
@@ -510,6 +544,7 @@ em { font-style: italic; }
   .top-nav a { font-size: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 }
 @media (max-width: 960px) {
+  .pm-grid { grid-template-columns: 1fr; }
   .n-grid, .n-grid.n4 { grid-template-columns: repeat(3, 1fr); row-gap: 34px; }
   .n-item:nth-child(4) { border-left: 0; padding-left: 0; }
   .kpis { grid-template-columns: 1fr 1fr; }
@@ -529,6 +564,9 @@ em { font-style: italic; }
 
 /* ---------- phone ---------- */
 @media (max-width: 640px) {
+  .pm-name { font-size: 19px; }
+  .pm-o { display: none; }
+  .pm-list a { grid-template-columns: 32px 1fr; }
   .exp-grid { grid-template-columns: 1fr; }
   .exp.wide .exp-ph { aspect-ratio: 4 / 3; }
   .exp figcaption { grid-template-columns: 1fr; }
