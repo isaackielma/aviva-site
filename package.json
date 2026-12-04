@@ -1,0 +1,27 @@
+{
+  "name": "aviva-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && vite build -c vite.gate.config.ts && cp -r public/media public/favicon.svg dist-gate/",
+    "build:preview": "tsc -b && VITE_PREVIEW=1 vite build -c vite.gate.config.ts && VITE_PREVIEW=1 vite build && mv dist/index.html dist/inicio.html && cp dist-gate/index.html dist/index.html && cp -r dist-gate/assets/. dist/assets/",
+    "start": "bun server.ts"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "5.2.8",
+    "@fontsource/jost": "5.2.8",
+    "gsap": "3.15.0",
+    "lenis": "1.3.26",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@vitejs/plugin-react": "5.1.0",
+    "typescript": "5.9.3",
+    "vite": "7.1.12"
+  }
+}
