@@ -6,6 +6,7 @@ import { Sun } from "../Logo";
 import { useMotion } from "../motion";
 import { Footer, Header, Pic, href, img, useLang, type PageId } from "../ui";
 import { Numbers } from "../sections";
+import { filmSrc } from "../film";
 import { PortugalMap } from "../PortugalMap";
 
 /** The opening film: the lighter file on phones, the sharper one on larger screens; still frame first. */
@@ -15,8 +16,7 @@ function HeroFilm() {
     const el = v.current;
     if (!el) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const w = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
-    el.src = w <= 900 ? "media/aviva-720.mp4" : w <= 2000 ? "media/aviva-1080.mp4" : "media/aviva-1440.mp4";
+    el.src = filmSrc();
     el.play().catch(() => {
       /* autoplay refused: the still frame stays */
     });

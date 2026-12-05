@@ -3,6 +3,7 @@ import "@fontsource/cormorant-garamond/300-italic.css";
 import "@fontsource/jost/300.css";
 import "@fontsource/jost/400.css";
 import "./gate.css";
+import { filmSrc } from "./film";
 
 // The public front door. It holds no site content: the server only serves the site to a browser that
 // has sent a valid invite code here (POST /gate/enter) and received the signed access cookie.
@@ -89,8 +90,7 @@ apply();
 // The film: lighter file on phones; the still frame stays for reduced motion or refused autoplay.
 const film = $<HTMLVideoElement>(".g-film");
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const vw = window.innerWidth * Math.min(window.devicePixelRatio || 1, 2);
-  film.src = vw <= 900 ? "media/aviva-720.mp4" : vw <= 2000 ? "media/aviva-1080.mp4" : "media/aviva-1440.mp4";
+  film.src = filmSrc();
   film.play().catch(() => {});
 }
 requestAnimationFrame(() => document.body.classList.add("ready"));
