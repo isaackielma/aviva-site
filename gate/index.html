@@ -48,7 +48,11 @@
             <button type="submit" class="g-enter" data-t="enter">Entrar</button>
             <p class="g-msg" role="alert" aria-live="assertive"></p>
           </form>
-          <p class="g-foot"><span data-t="ask">Não tem um código?</span> <button type="button" class="g-link" data-go="request" data-t="askBtn">Solicitar acesso</button></p>
+          <div class="g-or" aria-hidden="true"><span data-t="or">ou</span></div>
+          <button type="button" class="g-cta" data-go="request">
+            <span class="g-cta-t" data-t="askBtn">Solicitar acesso</span>
+            <span class="g-cta-s" data-t="ask">Sem código? Identifique-se e entre agora.</span>
+          </button>
         </section>
         <section class="g-panel" data-panel="request" hidden>
           <form class="g-req" novalidate>

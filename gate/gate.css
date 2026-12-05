@@ -26,6 +26,8 @@ a { color: inherit; }
 @keyframes rise { to { transform: none; opacity: 1; } }
 .g-word { font-size: 15px; letter-spacing: 0.5em; margin: 14px -0.5em 44px 0; }
 .g-title, .g-lead, .g-form, .g-foot { opacity: 0; transform: translateY(14px); }
+.g-or, .g-cta { opacity: 0; transform: translateY(14px); }
+.ready .g-or, .ready .g-cta { animation: up 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; animation-delay: 1.85s; }
 .ready .g-title, .ready .g-lead, .ready .g-form, .ready .g-foot { animation: up 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
 .ready .g-title { animation-delay: 1.4s; }
 .ready .g-lead { animation-delay: 1.55s; }
@@ -64,7 +66,7 @@ a { color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
-  .g-film, .g-title, .g-lead, .g-form, .g-foot, .g-disc, .g-req, .g-done { opacity: 1 !important; transform: none !important; }
+  .g-film, .g-title, .g-lead, .g-form, .g-foot, .g-disc, .g-req, .g-done, .g-or, .g-cta { opacity: 1 !important; transform: none !important; }
   .g-rays line { stroke-dashoffset: 0; }
 }
 
@@ -102,3 +104,14 @@ a { color: inherit; }
   .g-word { margin-bottom: 26px; }
   .g-lead { margin-bottom: 26px; }
 }
+
+/* ---------- request access, on the code screen ---------- */
+.g-or { display: flex; align-items: center; gap: 16px; width: min(340px, 100%); margin: 26px auto 22px; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(243, 237, 228, 0.5); }
+.g-or::before, .g-or::after { content: ""; flex: 1; height: 1px; background: rgba(243, 237, 228, 0.22); }
+.g-cta { display: flex; flex-direction: column; align-items: center; gap: 6px; width: min(340px, 100%); margin: 0 auto; padding: 18px 22px; background: #c77628; color: #16120f; border: 1px solid #c77628; transition: background 0.35s, color 0.35s, transform 0.35s; }
+.g-cta:hover { background: #d8893b; transform: translateY(-1px); }
+.g-cta:focus-visible { outline: 1px solid var(--cream); outline-offset: 4px; }
+.g-cta-t { font-size: 13px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; }
+.g-cta-s { font-size: 13px; letter-spacing: 0.02em; color: rgba(22, 18, 15, 0.78); }
+.g-panel[data-panel="code"] .g-form { gap: 18px; }
+.g-panel[data-panel="code"] .g-msg:empty { min-height: 0; }

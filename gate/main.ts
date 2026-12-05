@@ -12,10 +12,11 @@ type Lang = "pt" | "en";
 const T: Record<Lang, Record<string, string>> = {
   pt: {
     title: "Acesso por convite.",
-    lead: "Este espaço é reservado a convidados. Digite seu código de convite para entrar.",
+    lead: "Um espaço reservado a investidores convidados. Entre com o seu código, ou solicite o seu acesso em um minuto.",
     label: "Código de convite",
     enter: "Entrar",
-    ask: "Não tem um código?",
+    ask: "Sem código? Identifique-se e entre agora.",
+    or: "ou",
     askBtn: "Solicitar acesso",
     titleReq: "Solicitar acesso.",
     leadReq: "Para preservar a confidencialidade dos nossos sócios e projetos, o acesso é pessoal. Identifique-se para entrar; você receberá o seu código por email.",
@@ -44,10 +45,11 @@ const T: Record<Lang, Record<string, string>> = {
   },
   en: {
     title: "By invitation only.",
-    lead: "This space is reserved for invited guests. Enter your invitation code to continue.",
+    lead: "A space reserved for invited investors. Enter your code, or request your access in a minute.",
     label: "Invitation code",
     enter: "Enter",
-    ask: "No code?",
+    ask: "No code? Tell us who you are and enter now.",
+    or: "or",
     askBtn: "Request access",
     titleReq: "Request access.",
     leadReq: "To protect the confidentiality of our partners and projects, access is personal. Tell us who you are to enter; your code will be sent by email.",
