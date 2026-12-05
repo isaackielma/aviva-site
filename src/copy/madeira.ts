@@ -1,13 +1,9 @@
 // Vila Regenerativa Sênior, Madeira. Concept, jobs and funding routes from the project deck (Figma, 2026);
-// the location beside the hospital and the in-house nursing as described by the team. The hospital is not
-// named until the team confirms how it may be cited.
-// The financial figures are Aviva's preliminary estimates, built with the Quinta da Baleia construction cost
-// (€1,800/m²) and a Madeira sale price of €4,200/m², and are labelled as estimates on the page.
-//
-// Model (rounded): 70 single-storey homes, average 90 m² (6,300 m²) at €1,800/m² = €11.3M; community and
-// health centre ≈ 2,500 m² at €2,500/m² = €6.3M; land 7 ha, infrastructure and landscape €5M; studies, permits
-// and management €2.4M. Total ≈ €25M. Sales 70 × ≈ €378k = €26.5M; services fee ≈ €1,500/month per home plus
-// external clinic services ≈ €1.9M/yr; centre valued on its income ≈ €9M. Value ≈ €35.5M.
+// the location beside the hospital and the in-house nursing as described by the team. Neighbouring hospital:
+// Hospital Central e Universitário da Madeira, Santa Quitéria (Funchal), about 600 beds, under construction,
+// opening expected at the end of 2029 (regional government, July 2026); the page says so.
+// The financial figures are Aviva's preliminary estimates (construction at the Quinta da Baleia cost of
+// €1,800/m², sales at €4,200/m²) and are labelled as estimates on the page.
 import type { L, Project } from "./types";
 
 export const madeira: L<Project> = {
@@ -15,14 +11,14 @@ export const madeira: L<Project> = {
     slug: "madeira",
     name: "Vila Regenerativa Sênior",
     where: "Ilha da Madeira",
-    card: { img: "r-mad-village-aerial", line: "Uma vila para viver bem a longevidade, ao lado de um grande hospital, com alma de resort, na ilha eleita a melhor do mundo.", status: "70 casas · investimento ≈ €25 M" },
-    seo: { title: "Vila Regenerativa Sênior Madeira | Aviva", description: "Uma vila sênior de alto padrão na Madeira, ao lado de um grande hospital, com enfermagem própria e o conforto de um resort." },
+    card: { img: "r-mad-village-aerial", line: "Uma vila para viver bem a longevidade, ao lado do novo Hospital Central e Universitário da Madeira, com alma de resort, na ilha eleita a melhor do mundo.", status: "70 casas · investimento ≈ €25 M" },
+    seo: { title: "Vila Regenerativa Sênior Madeira | Aviva", description: "Uma vila sênior de alto padrão na Madeira, ao lado do novo Hospital Central e Universitário da Madeira, com enfermagem própria e o conforto de um resort." },
     hero: {
       img: "mad-north",
       place: "Vila Regenerativa Sênior · Ilha da Madeira",
       h1a: "Não é um lar. Não é um hospital.",
       h1b: "É uma vila.",
-      lead: "Comunidade, natureza e longevidade, numa vila térrea ao lado de um dos maiores hospitais de Portugal.",
+      lead: "Comunidade, natureza e longevidade, numa vila térrea ao lado do novo Hospital Central e Universitário da Madeira.",
     },
     numbers: [
       { v: "70", k: "Casas térreas e acessíveis" },
@@ -34,7 +30,7 @@ export const madeira: L<Project> = {
     statement: {
       text: "A Europa está envelhecendo. A Madeira pode liderar.",
       body: "Até 2050, cerca de 30% dos europeus terão mais de 60 anos. A solidão, as casas que não se adaptam e uma saúde que trata em vez de prevenir pedem outra resposta. Esta é a nossa: uma vila onde envelhecer é viver bem, com o conforto de um resort e um preço que não é de resort.",
-      img: { src: "r-mad-village-aerial", cap: "A vila vista de longe: casas térreas em torno do centro comunitário e de saúde, jardins em socalcos, o mar à frente e o hospital ao lado. Imagem ilustrativa do conceito." },
+      img: { src: "r-mad-village-aerial", cap: "A vila vista de longe: casas térreas em torno do centro comunitário e de saúde, jardins em socalcos, o mar à frente e o novo hospital central ao lado. Imagem ilustrativa do conceito." },
     },
     story: {
       kicker: "O lugar",
@@ -63,7 +59,7 @@ export const madeira: L<Project> = {
           img: "mad-active",
           tag: "Saúde e longevidade",
           h: "Viver mais, e viver bem.",
-          d: "Ar puro, mais de 2 000 km de levadas para caminhar, peixe fresco e frutos tropicais, ao ritmo da ilha. E, ao lado da vila, um dos maiores hospitais do país.",
+          d: "Ar puro, mais de 2 000 km de levadas para caminhar, peixe fresco e frutos tropicais, ao ritmo da ilha. E, ao lado da vila, o novo Hospital Central e Universitário da Madeira, com cerca de 600 camas, em construção e com abertura prevista para o fim de 2029.",
         },
       ],
     },
@@ -82,7 +78,7 @@ export const madeira: L<Project> = {
     rows: {
       title: "A vida na vila.",
       items: [
-        { img: "r-mad-care", t: "Cuidado, sem parecer um hospital", meta: "Enfermagem 24 h · hospital ao lado", d: "Enfermagem profissional dentro da vila e o hospital ao lado, para quem precisa de atenção médica constante. Tudo isto num lugar que parece férias longas, e não uma instituição." },
+        { img: "r-mad-care", t: "Cuidado, sem parecer um hospital", meta: "Enfermagem 24 h · hospital central ao lado", d: "Enfermagem profissional dentro da vila e o novo Hospital Central e Universitário da Madeira ao lado, para quem precisa de atenção médica constante. Tudo isto num lugar que parece férias longas, e não uma instituição." },
         { img: "r-mad-path", t: "Tudo a cinco minutos a pé", meta: "Casas térreas · sem escadas · sem carros", d: "Casas térreas e acessíveis, organizadas em torno de um centro comunitário, com jardins e caminhos para pedestres. Design universal, luz natural e energia limpa." },
         { img: "r-mad-garden", t: "Uma comunidade ativa", meta: "Bem-estar · hortas · programas sociais", d: "Centro de bem-estar, piscina, hortas comunitárias e programas sociais contra o isolamento. Envelhecimento ativo, com integração na vida da ilha." },
       ],
@@ -94,6 +90,7 @@ export const madeira: L<Project> = {
         ["Casas", "70, T1 e T2, de 75 a 110 m²"],
         ["Centro comunitário e de saúde", "≈ 2 500 m²"],
         ["Terreno", "≈ 7 hectares, em identificação"],
+        ["Hospital vizinho", "Hospital Central e Universitário da Madeira, ≈ 600 camas, em construção (abertura prevista: fim de 2029)"],
         ["Modelo", "Parceria público-privada"],
         ["Fase piloto", "18 a 24 meses"],
         ["Início da construção", "Previsto para 2027"],
@@ -172,14 +169,14 @@ export const madeira: L<Project> = {
     slug: "madeira",
     name: "Regenerative Senior Village",
     where: "Madeira Island",
-    card: { img: "r-mad-village-aerial", line: "A village for living longevity well, beside a major hospital, with the soul of a resort, on the island voted the world's best.", status: "70 homes · investment ≈ €25M" },
-    seo: { title: "Regenerative Senior Village, Madeira | Aviva", description: "A high-end senior village in Madeira, beside a major hospital, with in-house nursing and the comfort of a resort." },
+    card: { img: "r-mad-village-aerial", line: "A village for living longevity well, beside the new Central and University Hospital of Madeira, with the soul of a resort, on the island voted the world's best.", status: "70 homes · investment ≈ €25M" },
+    seo: { title: "Regenerative Senior Village, Madeira | Aviva", description: "A high-end senior village in Madeira, beside the new Central and University Hospital of Madeira, with in-house nursing and the comfort of a resort." },
     hero: {
       img: "mad-north",
       place: "Regenerative Senior Village · Madeira Island",
       h1a: "Not a care home. Not a hospital.",
       h1b: "A village.",
-      lead: "Community, nature and longevity, in a single-storey village beside one of Portugal's largest hospitals.",
+      lead: "Community, nature and longevity, in a single-storey village beside the new Central and University Hospital of Madeira.",
     },
     numbers: [
       { v: "70", k: "Accessible single-storey homes" },
@@ -191,7 +188,7 @@ export const madeira: L<Project> = {
     statement: {
       text: "Europe is ageing. Madeira can lead.",
       body: "By 2050, about 30% of Europeans will be over 60. Loneliness, homes that do not adapt and healthcare that treats instead of prevents call for a different answer. This is ours: a village where growing older means living well, with the comfort of a resort and a price that is not a resort's.",
-      img: { src: "r-mad-village-aerial", cap: "The village from afar: single-storey homes around the community and health centre, terraced gardens, the sea ahead and the hospital next door. Illustrative image of the concept." },
+      img: { src: "r-mad-village-aerial", cap: "The village from afar: single-storey homes around the community and health centre, terraced gardens, the sea ahead and the new central hospital next door. Illustrative image of the concept." },
     },
     story: {
       kicker: "The place",
@@ -220,7 +217,7 @@ export const madeira: L<Project> = {
           img: "mad-active",
           tag: "Health and longevity",
           h: "Living longer, and living well.",
-          d: "Clean air, more than 2,000 km of levada trails, fresh fish and tropical fruit, at the island's pace. And, next to the village, one of the largest hospitals in the country.",
+          d: "Clean air, more than 2,000 km of levada trails, fresh fish and tropical fruit, at the island's pace. And, next to the village, the new Central and University Hospital of Madeira, with about 600 beds, under construction and expected to open at the end of 2029.",
         },
       ],
     },
@@ -239,7 +236,7 @@ export const madeira: L<Project> = {
     rows: {
       title: "Life in the village.",
       items: [
-        { img: "r-mad-care", t: "Care, without feeling like a hospital", meta: "24-hour nursing · hospital next door", d: "Professional nursing inside the village and the hospital next door, for those who need constant medical attention. All of it in a place that feels like a long holiday, not an institution." },
+        { img: "r-mad-care", t: "Care, without feeling like a hospital", meta: "24-hour nursing · central hospital next door", d: "Professional nursing inside the village and the new Central and University Hospital of Madeira next door, for those who need constant medical attention. All of it in a place that feels like a long holiday, not an institution." },
         { img: "r-mad-path", t: "Everything five minutes on foot", meta: "Single-storey · no stairs · no cars", d: "Accessible single-storey homes around a community centre, with gardens and footpaths. Universal design, natural light and clean energy." },
         { img: "r-mad-garden", t: "An active community", meta: "Wellness · gardens · social programmes", d: "A wellness centre, a pool, community gardens and social programmes against isolation. Active ageing, woven into island life." },
       ],
@@ -251,6 +248,7 @@ export const madeira: L<Project> = {
         ["Homes", "70, one and two bedrooms, 75 to 110 m²"],
         ["Community and health centre", "≈ 2,500 m²"],
         ["Land", "≈ 7 hectares, being identified"],
+        ["Neighbouring hospital", "Central and University Hospital of Madeira, ≈ 600 beds, under construction (expected opening: end of 2029)"],
         ["Model", "Public-private partnership"],
         ["Pilot phase", "18 to 24 months"],
         ["Construction start", "Planned for 2027"],
