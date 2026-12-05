@@ -79,12 +79,15 @@ a { color: inherit; }
 .g-field input { background: transparent; border: 0; border-bottom: 1px solid rgba(243, 237, 228, 0.32); color: var(--cream); font: inherit; font-size: 17px; padding: 6px 0 8px; border-radius: 0; transition: border-color 0.3s; }
 .g-field input::placeholder { color: rgba(243, 237, 228, 0.25); }
 .g-field input:focus { outline: none; border-bottom-color: var(--cream); }
+.g-check.bad { border-color: #f1c9a0; background: rgba(241, 201, 160, 0.1); }
 .g-req .bad input, .g-check.bad span { border-bottom-color: #f1c9a0; color: #f1c9a0; }
 .g-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.g-check { display: flex; gap: 12px; align-items: flex-start; font-size: 13.5px; line-height: 1.5; color: rgba(243, 237, 228, 0.8); margin-top: 6px; cursor: pointer; }
-.g-check input { appearance: none; flex: none; width: 18px; height: 18px; margin-top: 1px; border: 1px solid rgba(243, 237, 228, 0.55); background: transparent; display: grid; place-items: center; cursor: pointer; }
+.g-check { display: flex; gap: 14px; align-items: center; font-size: 15px; line-height: 1.5; color: var(--cream); margin-top: 10px; padding: 14px 16px; border: 1px solid rgba(202, 151, 42, 0.55); background: rgba(22, 18, 15, 0.45); cursor: pointer; transition: border-color 0.3s, background 0.3s; }
+.g-check:hover { border-color: #ca972a; }
+.g-check:has(input:checked) { border-color: #c77628; background: rgba(199, 118, 40, 0.12); }
+.g-check input { appearance: none; flex: none; width: 24px; height: 24px; margin: 0; border: 1.5px solid #ca972a; background: transparent; display: grid; place-items: center; cursor: pointer; }
 .g-check input:checked { background: #c77628; border-color: #c77628; }
-.g-check input:checked::after { content: ""; width: 5px; height: 9px; border: solid #16120f; border-width: 0 2px 2px 0; transform: translateY(-1px) rotate(45deg); }
+.g-check input:checked::after { content: ""; width: 7px; height: 12px; border: solid #16120f; border-width: 0 2px 2px 0; transform: translateY(-1px) rotate(45deg); }
 .g-req .g-enter { align-self: center; margin-top: 10px; }
 .g-req.busy .g-enter { opacity: 0.4; pointer-events: none; }
 .g-rmsg { text-align: center; }
