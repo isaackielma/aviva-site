@@ -3,8 +3,8 @@ import type { L } from "./types";
 
 export const CONTACT = {
   email: "avivahousing@gmail.com",
-  whatsapp: "34652964984",
-  whatsappLabel: "+34 652 964 984",
+  whatsapp: "351931452505",
+  whatsappLabel: "+351 931 452 505",
 };
 export const mailto = (subject: string, body = "") =>
   `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}${body ? `&body=${encodeURIComponent(body)}` : ""}`;
