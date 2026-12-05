@@ -12,7 +12,9 @@
 //   ACCESS_DAYS     how long a browser stays signed in (default 30)
 //   ADMIN_PASSWORD  password for the team's list at /admin (user name: aviva). The list is off until set.
 //   DATA_DIR        where the database lives; point it at a Railway volume (default ./data)
-//   RESEND_API_KEY  enables email (personal code to the guest, alert to the team); optional
+//   GMAIL_APP_PASSWORD  enables email from avivahousing@gmail.com (personal code to the guest, alert to the team)
+//   GMAIL_USER      the Gmail account that sends, default avivahousing@gmail.com
+//   RESEND_API_KEY  alternative email service, used only when no Gmail app password is set
 //   MAIL_FROM       sender, default "Aviva <convite@avivahousing.com>"
 //   ALERT_EMAIL     who is told about each new request, default avivahousing@gmail.com
 //   PUBLIC_URL      default https://avivahousing.com
@@ -21,6 +23,7 @@ import { Database } from "bun:sqlite";
 import { createHmac, randomInt, timingSafeEqual } from "node:crypto";
 import { mkdirSync } from "node:fs";
 import { join, normalize } from "node:path";
+import nodemailer from "nodemailer";
 
 const SITE = join(import.meta.dir, "dist");
 const GATE = join(import.meta.dir, "dist-gate");
@@ -29,7 +32,13 @@ const DAYS = Number(process.env.ACCESS_DAYS || 30);
 const COOKIE = "aviva_access";
 const ADMIN = process.env.ADMIN_PASSWORD || "";
 const PUBLIC_URL = (process.env.PUBLIC_URL || "https://avivahousing.com").replace(/\/$/, "");
-const MAIL_FROM = process.env.MAIL_FROM || "Aviva <convite@avivahousing.com>";
+const GMAIL_USER = process.env.GMAIL_USER || "avivahousing@gmail.com";
+const GMAIL_PASS = (process.env.GMAIL_APP_PASSWORD || "").replace(/\s/g, "");
+const gmailOn = GMAIL_PASS.length === 16; // Google app passwords are 16 letters; anything else (like the placeholder) means "not set"
+const MAIL_FROM = process.env.MAIL_FROM || (gmailOn ? `Aviva <${GMAIL_USER}>` : "Aviva <convite@avivahousing.com>");
+const smtp = gmailOn
+  ? nodemailer.createTransport({ host: "smtp.gmail.com", port: 465, secure: true, auth: { user: GMAIL_USER, pass: GMAIL_PASS }, connectionTimeout: 10_000 })
+  : null;
 const ALERT_EMAIL = process.env.ALERT_EMAIL || "avivahousing@gmail.com";
 
 if (SECRET.length < 32) console.warn("SESSION_SECRET is missing or short: set a random string of 32+ characters.");
@@ -142,6 +151,15 @@ function limited(key: string, max = 8) {
 /* ---------- email (Resend) ---------- */
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 async function mail(to: string, subject: string, html: string, replyTo?: string) {
+  if (smtp) {
+    try {
+      await smtp.sendMail({ from: MAIL_FROM, to, subject, html, replyTo: replyTo || ALERT_EMAIL });
+      return true;
+    } catch (e) {
+      console.warn("mail (gmail): failed", String(e).slice(0, 200));
+      return false;
+    }
+  }
   const key = process.env.RESEND_API_KEY;
   if (!key) return false;
   try {
@@ -379,5 +397,5 @@ const server = Bun.serve({
 });
 
 console.log(
-  `aviva: listening on ${server.port}; ${invites().size} shared code(s); ${q.all.all().length} guest(s); email ${process.env.RESEND_API_KEY ? "on" : "off"}; admin ${ADMIN.length >= 10 ? "on" : "off"}`,
+  `aviva: listening on ${server.port}; ${invites().size} shared code(s); ${q.all.all().length} guest(s); email ${gmailOn ? "gmail" : process.env.RESEND_API_KEY ? "resend" : "off"}; admin ${ADMIN.length >= 10 ? "on" : "off"}`,
 );

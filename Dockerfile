@@ -10,6 +10,8 @@ FROM oven/bun:1.4.4
 WORKDIR /app
 COPY --from=build /app/dist ./dist
 COPY --from=build /app/dist-gate ./dist-gate
+COPY package.json bun.lock ./
+RUN bun install --frozen-lockfile --production
 COPY server.ts ./
 ENV PORT=8080
 EXPOSE 8080
