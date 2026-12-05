@@ -81,7 +81,7 @@ export const ericeira: L<Project> = {
     rows: {
       title: "Três peças, um ecossistema.",
       items: [
-        { img: "r-eri-quad", t: "O campus", meta: "1 200 alunos · 25 000 m² · 400 camas", d: "Uma faculdade internacional de hospitalidade, gestão e empreendedorismo, ao estilo dos grandes campus à beira-mar: edifícios baixos de pedra, cal e madeira, gramados abertos para o oceano, biblioteca, laboratórios de inovação e residência para estudantes." },
+        { img: "r-eri-quad", t: "O campus", meta: "1 200 alunos · 25 000 m² · 400 camas", d: "Uma faculdade profissionalizante de hospitalidade, gestão e empreendedorismo, ao estilo dos community colleges americanos à beira-mar. Lisboa, a 35 minutos, já tem universidades centenárias; o que falta à região é formar jovens para o trabalho, e é essa a prioridade do município. Edifícios baixos de pedra, cal e madeira, edifícios baixos de pedra, gramados abertos para o oceano, biblioteca, laboratórios e residência para estudantes." },
         { img: "r-eri-hotel", t: "O hotel", meta: "80 suítes · padrão seis estrelas", d: "Um hotel de porte médio, operado pelos estudantes sob a direção de executivos que já lideraram grandes empresas. Trabalho real, mentoria de primeiro nível e salários dignos, ao serviço de hóspedes exigentes. É a escola e é o negócio." },
         { img: "r-eri-residence", t: "As residências", meta: "25 casas · 450 m² · desde €2,9 M", d: "Vinte e cinco casas no topo da falésia, espaçadas e integradas na paisagem, com jardim, piscina e o Atlântico à frente. Os serviços do hotel à porta e um lugar com vida própria à volta." },
       ],
@@ -90,7 +90,8 @@ export const ericeira: L<Project> = {
       title: "O terreno",
       lead: "Entre as praias de São Julião e do Lizandro, numa das linhas costeiras mais icônicas da Europa.",
       items: [
-        ["Área", "≈ 50 hectares em frente ao oceano"],
+        ["Área", "≈ 50 hectares em frente ao oceano, com acesso a duas praias"],
+        ["Paisagem", "Cerca de metade do terreno permanece natural"],
         ["Localização", "Ericeira, Mafra"],
         ["Distância de Lisboa", "35 minutos"],
         ["Vistas", "Atlântico, Serra de Sintra e Cabo da Roca"],
@@ -155,7 +156,7 @@ export const ericeira: L<Project> = {
       h2: "Educação, hospitalidade, inovação e imobiliário.",
       lead: "A procura por educação global e por aprendizagem prática não para de crescer, e Portugal tornou-se um destino de escolha. Em Carcavelos, a Nova SBE já provou que um campus à beira-mar atrai alunos do mundo inteiro. Ericeira pode ser o próximo, e o mais belo.",
       items: [
-        { t: "Impacto social", d: "Formação com trabalho real e remunerado, e mentoria de quem já dirigiu grandes empresas." },
+        { t: "Impacto social", d: "Formação com trabalho real e remunerado, mentoria de quem já dirigiu grandes empresas e um programa de bolsas para jovens sem recursos." },
         { t: "Impacto local", d: "Emprego, comércio e vida o ano inteiro numa vila que hoje depende da alta temporada." },
         { t: "Impacto ambiental", d: "Baixa densidade, vegetação nativa, energia renovável e uma arquitetura que respeita a falésia." },
         { t: "Localização", d: "Lisboa a 35 minutos e o aeroporto a 40. O Palácio de Mafra e Sintra, Patrimônio Mundial da UNESCO, ao lado." },
@@ -248,7 +249,7 @@ export const ericeira: L<Project> = {
     rows: {
       title: "Three parts, one ecosystem.",
       items: [
-        { img: "r-eri-quad", t: "The campus", meta: "1,200 students · 25,000 m² · 400 beds", d: "An international school of hospitality, management and entrepreneurship, in the spirit of the great seaside campuses: low buildings of stone, lime and wood, lawns open to the ocean, a library, innovation labs and student housing." },
+        { img: "r-eri-quad", t: "The campus", meta: "1,200 students · 25,000 m² · 400 beds", d: "A vocational college of hospitality, management and entrepreneurship, in the spirit of America's seaside community colleges. Lisbon, 35 minutes away, already has centuries-old universities; what the region lacks is training young people for work, and that is the municipality's priority. Low buildings low buildings of stone, lime and wood, lawns open to the ocean, a library, innovation labs and student housing." },
         { img: "r-eri-hotel", t: "The hotel", meta: "80 suites · six-star standard", d: "A mid-sized hotel run by the students under executives who have led major companies. Real work, first-rate mentorship and dignified salaries, serving demanding guests. It is the school, and it is the business." },
         { img: "r-eri-residence", t: "The homes", meta: "25 homes · 450 m² · from €2.9M", d: "Twenty-five homes on top of the cliff, well spaced and part of the landscape, with a garden, a pool and the Atlantic ahead. The hotel's services at the door and a place with a life of its own around it." },
       ],
@@ -257,7 +258,8 @@ export const ericeira: L<Project> = {
       title: "The land",
       lead: "Between the beaches of São Julião and Lizandro, on one of Europe's most iconic coastlines.",
       items: [
-        ["Area", "≈ 50 hectares facing the ocean"],
+        ["Area", "≈ 50 hectares facing the ocean, with access to two beaches"],
+        ["Landscape", "About half of the land stays natural"],
         ["Location", "Ericeira, Mafra"],
         ["Distance from Lisbon", "35 minutes"],
         ["Views", "The Atlantic, Serra de Sintra and Cabo da Roca"],
@@ -322,7 +324,7 @@ export const ericeira: L<Project> = {
       h2: "Education, hospitality, innovation and real estate.",
       lead: "Demand for global education and hands-on learning keeps growing, and Portugal has become a destination of choice. In Carcavelos, Nova SBE has already shown that a seaside campus draws students from all over the world. Ericeira can be the next, and the most beautiful.",
       items: [
-        { t: "Social impact", d: "Training through real, paid work, mentored by people who have run major companies." },
+        { t: "Social impact", d: "Training through real, paid work, mentoring from people who have run major companies, and a scholarship programme for young people without means." },
         { t: "Local impact", d: "Jobs, trade and year-round life in a town that today depends on the high season." },
         { t: "Environmental impact", d: "Low density, native vegetation, renewable energy and architecture that respects the cliff." },
         { t: "Location", d: "Lisbon 35 minutes away and the airport 40. Mafra Palace and Sintra, UNESCO World Heritage, next door." },

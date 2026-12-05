@@ -29,7 +29,7 @@ export const madeira: L<Project> = {
     ],
     statement: {
       text: "A Europa está envelhecendo. A Madeira pode liderar.",
-      body: "Até 2050, cerca de 30% dos europeus terão mais de 60 anos. A solidão, as casas que não se adaptam e uma saúde que trata em vez de prevenir pedem outra resposta. Esta é a nossa: uma vila onde envelhecer é viver bem, com o conforto de um resort e um preço que não é de resort.",
+      body: "Até 2050, cerca de 30% dos europeus terão mais de 60 anos. A solidão, as casas que não se adaptam e uma saúde que trata em vez de prevenir pedem outra resposta. Esta é a nossa: uma vila onde envelhecer é viver bem, com o conforto de um resort e um preço que não é de resort. E o modelo já existe em Portugal: há hotéis de cinco estrelas convertidos em residências sênior, operados por grupos privados e pagos por residente.",
       img: { src: "r-mad-village-aerial", cap: "A vila vista de longe: casas térreas em torno do centro comunitário e de saúde, jardins em socalcos, o mar à frente e o novo hospital central ao lado. Imagem ilustrativa do conceito." },
     },
     story: {
@@ -187,7 +187,7 @@ export const madeira: L<Project> = {
     ],
     statement: {
       text: "Europe is ageing. Madeira can lead.",
-      body: "By 2050, about 30% of Europeans will be over 60. Loneliness, homes that do not adapt and healthcare that treats instead of prevents call for a different answer. This is ours: a village where growing older means living well, with the comfort of a resort and a price that is not a resort's.",
+      body: "By 2050, about 30% of Europeans will be over 60. Loneliness, homes that do not adapt and healthcare that treats instead of prevents call for a different answer. This is ours: a village where growing older means living well, with the comfort of a resort and a price that is not a resort's. And the model already exists in Portugal: five-star hotels converted into senior residences, run by private groups and paid for per resident.",
       img: { src: "r-mad-village-aerial", cap: "The village from afar: single-storey homes around the community and health centre, terraced gardens, the sea ahead and the new central hospital next door. Illustrative image of the concept." },
     },
     story: {
