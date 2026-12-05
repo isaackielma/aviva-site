@@ -29,7 +29,7 @@ export const madeira: L<Project> = {
     ],
     statement: {
       text: "A Europa está envelhecendo. A Madeira pode liderar.",
-      body: "Até 2050, cerca de 30% dos europeus terão mais de 60 anos. A solidão, as casas que não se adaptam e uma saúde que trata em vez de prevenir pedem outra resposta. Esta é a nossa: uma vila onde envelhecer é viver bem, com o conforto de um resort e um preço que não é de resort. E o modelo já existe em Portugal: há hotéis de cinco estrelas convertidos em residências sênior, operados por grupos privados e pagos por residente.",
+      body: "Até 2050, cerca de 30% dos europeus terão mais de 60 anos. A solidão, as casas que não se adaptam e uma saúde que trata em vez de prevenir pedem outra resposta. Esta é a nossa: uma vila onde envelhecer é viver bem, com o conforto de um resort e um preço que não é de resort. E o modelo já existe em Portugal: há hotéis de cinco estrelas convertidos em residências sênior, operados por grupos privados e pagos por residente. Desenvolvemos a vila com parceiros locais que conhecem esse modelo por dentro: especialistas em saúde, em construção e em gestão de residências sênior.",
       img: { src: "r-mad-village-aerial", cap: "A vila vista de longe: casas térreas em torno do centro comunitário e de saúde, jardins em socalcos, o mar à frente e o novo hospital central ao lado. Imagem ilustrativa do conceito." },
     },
     story: {
@@ -149,6 +149,7 @@ export const madeira: L<Project> = {
         { t: "Emprego", d: "Mais de 150 postos de trabalho qualificados, na sua maioria locais: enfermagem, cuidados, cozinha, manutenção e bem-estar." },
         { t: "Investimento", d: "Cerca de 25 milhões de euros, com acesso a fundos europeus: Horizonte Europa, FEDER, FSE+ e EIT Health." },
         { t: "Comércio local", d: "Um crescimento estimado de 40% no comércio da envolvente." },
+        { t: "Parceiros locais", d: "Uma equipe com especialistas portugueses em saúde, construção e gestão de residências sênior, e diálogo próximo com as autoridades da região, para um projeto feito com a comunidade." },
         { t: "Território", d: "Construção sustentável, energia limpa e preservação da biodiversidade, num modelo replicável noutras ilhas e regiões." },
       ],
     },
@@ -187,7 +188,7 @@ export const madeira: L<Project> = {
     ],
     statement: {
       text: "Europe is ageing. Madeira can lead.",
-      body: "By 2050, about 30% of Europeans will be over 60. Loneliness, homes that do not adapt and healthcare that treats instead of prevents call for a different answer. This is ours: a village where growing older means living well, with the comfort of a resort and a price that is not a resort's. And the model already exists in Portugal: five-star hotels converted into senior residences, run by private groups and paid for per resident.",
+      body: "By 2050, about 30% of Europeans will be over 60. Loneliness, homes that do not adapt and healthcare that treats instead of prevents call for a different answer. This is ours: a village where growing older means living well, with the comfort of a resort and a price that is not a resort's. And the model already exists in Portugal: five-star hotels converted into senior residences, run by private groups and paid for per resident. We are developing the village with local partners who know this model from the inside: specialists in healthcare, construction and senior-residence management.",
       img: { src: "r-mad-village-aerial", cap: "The village from afar: single-storey homes around the community and health centre, terraced gardens, the sea ahead and the new central hospital next door. Illustrative image of the concept." },
     },
     story: {
@@ -307,6 +308,7 @@ export const madeira: L<Project> = {
         { t: "Jobs", d: "More than 150 skilled jobs, mostly local: nursing, care, kitchen, maintenance and wellness." },
         { t: "Investment", d: "About €25 million, with access to European funds: Horizon Europe, ERDF, ESF+ and EIT Health." },
         { t: "Local trade", d: "An estimated 40% growth in trade around the village." },
+        { t: "Local partners", d: "A team that includes Portuguese specialists in healthcare, construction and senior-residence management, in close dialogue with the region's authorities, for a project built with the community." },
         { t: "Land", d: "Sustainable construction, clean energy and protected biodiversity, in a model that can be repeated on other islands and regions." },
       ],
     },

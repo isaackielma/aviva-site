@@ -57,6 +57,7 @@ export const site = {
         lead: "Os nossos projetos são grandes e ambiciosos. Procuramos investidores que se identificam com o impacto social, ambiental e econômico de cada um, e que querem fazer parte dele desde o início.",
         items: [
           { t: "Coinvestimento por projeto", d: "Cada projeto tem a sua estrutura, o seu calendário e os seus números, apresentados em privado." },
+          { t: "Parceiros locais", d: "Em cada região, uma rede de especialistas e de pessoas-chave locais: construção, operação, saúde e diálogo com os municípios, para que cada projeto avance com a comunidade." },
           { t: "Transparência", d: "Acesso direto à equipe, às licenças e a cada etapa, do terreno à entrega." },
           { t: "Impacto acompanhado", d: "Social, ambiental e econômico, medido do primeiro dia à entrega." },
           { t: "Longo prazo", d: "Uma empresa familiar com mais de 40 anos de experiência no ramo imobiliário." },
@@ -141,6 +142,7 @@ export const site = {
         lead: "Our projects are large and ambitious. We are looking for investors who identify with the social, environmental and economic impact of each one, and who want to be part of it from the start.",
         items: [
           { t: "Project-by-project co-investment", d: "Each project has its own structure, timeline and numbers, presented privately." },
+          { t: "Local partners", d: "In each region, a network of specialists and key local people: construction, operations, healthcare and dialogue with the municipalities, so that every project moves forward with the community." },
           { t: "Transparency", d: "Direct access to the team, the permits and every stage, from land to handover." },
           { t: "Tracked impact", d: "Social, environmental and economic, measured from day one to handover." },
           { t: "Long term", d: "A family company with more than 40 years of experience in real estate." },
