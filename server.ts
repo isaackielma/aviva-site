@@ -12,11 +12,11 @@
 //   ACCESS_DAYS     how long a browser stays signed in (default 30)
 //   ADMIN_PASSWORD  password for the team's list at /admin (user name: aviva). The list is off until set.
 //   DATA_DIR        where the database lives; point it at a Railway volume (default ./data)
-//   GMAIL_APP_PASSWORD  enables email from avivahousing@gmail.com (personal code to the guest, alert to the team)
-//   GMAIL_USER      the Gmail account that sends, default avivahousing@gmail.com
+//   GMAIL_APP_PASSWORD  enables email from avivaincorporadora@gmail.com (personal code to the guest, alert to the team)
+//   GMAIL_USER      the Gmail account that sends, default avivaincorporadora@gmail.com
 //   RESEND_API_KEY  alternative email service, used only when no Gmail app password is set
 //   MAIL_FROM       sender, default "Aviva <convite@avivahousing.com>"
-//   ALERT_EMAIL     who is told about each new request, default avivahousing@gmail.com
+//   ALERT_EMAIL     who is told about each new request, default avivaincorporadora@gmail.com
 //   PUBLIC_URL      default https://avivahousing.com
 //   PORT            set by Railway
 import { Database } from "bun:sqlite";
@@ -32,14 +32,14 @@ const DAYS = Number(process.env.ACCESS_DAYS || 30);
 const COOKIE = "aviva_access";
 const ADMIN = process.env.ADMIN_PASSWORD || "";
 const PUBLIC_URL = (process.env.PUBLIC_URL || "https://avivahousing.com").replace(/\/$/, "");
-const GMAIL_USER = process.env.GMAIL_USER || "avivahousing@gmail.com";
+const GMAIL_USER = process.env.GMAIL_USER || "avivaincorporadora@gmail.com";
 const GMAIL_PASS = (process.env.GMAIL_APP_PASSWORD || "").replace(/\s/g, "");
 const gmailOn = GMAIL_PASS.length === 16; // Google app passwords are 16 letters; anything else (like the placeholder) means "not set"
 const MAIL_FROM = process.env.MAIL_FROM || (gmailOn ? `Aviva <${GMAIL_USER}>` : "Aviva <convite@avivahousing.com>");
 const smtp = gmailOn
   ? nodemailer.createTransport({ host: "smtp.gmail.com", port: 465, secure: true, auth: { user: GMAIL_USER, pass: GMAIL_PASS }, connectionTimeout: 10_000 })
   : null;
-const ALERT_EMAIL = process.env.ALERT_EMAIL || "avivahousing@gmail.com";
+const ALERT_EMAIL = process.env.ALERT_EMAIL || "avivaincorporadora@gmail.com";
 
 if (SECRET.length < 32) console.warn("SESSION_SECRET is missing or short: set a random string of 32+ characters.");
 

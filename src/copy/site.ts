@@ -2,7 +2,7 @@
 import type { L } from "./types";
 
 export const CONTACT = {
-  email: "avivahousing@gmail.com",
+  email: "avivaincorporadora@gmail.com",
   whatsapp: "351931452505",
   whatsappLabel: "+351 931 452 505",
 };
