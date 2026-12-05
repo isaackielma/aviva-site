@@ -5,3 +5,4 @@ dist-gate/
 .env
 .env.*
 .DS_Store
+data/

@@ -41,15 +41,40 @@
         <p class="g-word">AVIVA</p>
         <h1 class="g-title" data-t="title">Acesso por convite.</h1>
         <p class="g-lead" data-t="lead">Este espaço é reservado a convidados. Digite seu código de convite para entrar.</p>
-        <form class="g-form" novalidate>
-          <label class="sr" for="code" data-t="label">Código de convite</label>
-          <input id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="64" required placeholder="—" />
-          <button type="submit" class="g-enter" data-t="enter">Entrar</button>
-          <p class="g-msg" role="alert" aria-live="assertive"></p>
-        </form>
-        <p class="g-foot"><span data-t="ask">Não tem um código? Solicite a</span> <a href="mailto:avivahousing@gmail.com?subject=Aviva%3A%20pedido%20de%20acesso">avivahousing@gmail.com</a></p>
+        <section class="g-panel" data-panel="code">
+          <form class="g-form" novalidate>
+            <label class="sr" for="code" data-t="label">Código de convite</label>
+            <input id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="64" required placeholder="—" />
+            <button type="submit" class="g-enter" data-t="enter">Entrar</button>
+            <p class="g-msg" role="alert" aria-live="assertive"></p>
+          </form>
+          <p class="g-foot"><span data-t="ask">Não tem um código?</span> <button type="button" class="g-link" data-go="request" data-t="askBtn">Solicitar acesso</button></p>
+        </section>
+        <section class="g-panel" data-panel="request" hidden>
+          <form class="g-req" novalidate>
+            <label class="g-field"><span data-t="fName">Nome completo</span><input name="name" autocomplete="name" maxlength="120" required /></label>
+            <label class="g-field"><span data-t="fEmail">Email</span><input name="email" type="email" autocomplete="email" maxlength="160" required /></label>
+            <label class="g-field"><span data-t="fPhone">Telefone / WhatsApp</span><input name="phone" type="tel" autocomplete="tel" maxlength="40" required placeholder="+55 11 99999 9999" /></label>
+            <label class="g-field"><span data-t="fRef">Quem te indicou?</span><input name="referral" maxlength="160" required /></label>
+            <label class="g-hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+            <label class="g-check"><input type="checkbox" name="nda" required /><span><span data-t="nda1">Li e concordo com os</span> <button type="button" class="g-link" data-terms data-t="nda2">termos de confidencialidade (NDA)</button></span></label>
+            <button type="submit" class="g-enter" data-t="reqBtn">Solicitar acesso</button>
+            <p class="g-msg g-rmsg" role="alert" aria-live="assertive"></p>
+          </form>
+          <p class="g-foot"><button type="button" class="g-link" data-go="code" data-t="back">Já tenho um código</button></p>
+        </section>
+        <section class="g-panel" data-panel="done" hidden>
+          <p class="g-done" aria-live="polite"></p>
+        </section>
       </div>
     </main>
+    <dialog class="g-terms" aria-labelledby="terms-h">
+      <div class="g-terms-in">
+        <h2 id="terms-h" data-t="tTitle">Termos de confidencialidade</h2>
+        <div class="g-terms-body"></div>
+        <button type="button" class="g-enter" data-close data-t="tOk">Entendi</button>
+      </div>
+    </dialog>
     <script type="module" src="./main.ts"></script>
   </body>
 </html>
